@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Yadav | Research Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 30px 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #1abc9c;
+        }
+        section {
+            background: white;
+            margin: 30px auto;
+            padding: 30px;
+            width: 80%;
+            max-width: 900px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+        img.profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 20px 0;
+            border: 5px solid #1abc9c;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            margin: 8px 0;
+        }
+        h2 {
+            border-bottom: 3px solid #1abc9c;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        a {
+            color: #1abc9c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
+        <h1>Abhishek Yadav</h1>
+        <p>PhD Scholar in Information Systems</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#publications">Publications</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Welcome to my research profile. I am a PhD scholar specializing in Information Systems, with a strong interest in digital transformation, sustainable development, and AI fairness. My research focuses on leveraging AI and machine learning to drive meaningful insights and societal impact.</p>
+    </section>
+    
+    <section id="publications">
+        <h2>Publications</h2>
+        <div id="journal-section">
+            <h3>Journal Articles</h3>
+            <ul id="journal-articles"></ul>
+        </div>
+        <div id="conference-section">
+            <h3>Conference Proceedings</h3>
+            <ul id="conference-proceedings"></ul>
+        </div>
+        <div id="book-chapter-section">
+            <h3>Book Chapters</h3>
+            <ul id="book-chapters"></ul>
+        </div>
+    </section>
+    
+    <section id="blog">
+        <h2>Blog</h2>
+        <div id="blog-posts">
+            <p>No blog posts yet. Stay tuned!</p>
+        </div>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:abhishek.alagarasu@gmail.com">abhishek.alagarasu@gmail.com</a></p>
+        <p>ORCID: <a href="https://orcid.org/0009-0009-6293-0805">View Profile</a></p>
+        <p>ResearchGate: <a href="https://www.researchgate.net/profile/Abhishek-Yadav-142">View Profile</a></p>
+        <p>Web of Science: <a href="https://www.webofscience.com/wos/author/record/MAI-2298-2025">View Profile</a></p>
+        <div id="citation-metrics">
+            <h3>Citation Metrics</h3>
+            <p>Total Citations: <span id="total-citations">Loading...</span></p>
+            <p>H-Index: <span id="h-index">Calculating...</span></p>
+        </div>
+    </section>
+    
+    <script>
+        async function fetchPublications() {
+            const response = await fetch('https://pub.orcid.org/v3.0/0009-0009-6293-0805/works', {
+                headers: { 'Accept': 'application/json' }
+            });
+            const data = await response.json();
+            const works = data.group;
+            const journalList = document.getElementById("journal-articles");
+            const conferenceList = document.getElementById("conference-proceedings");
+            const bookList = document.getElementById("book-chapters");
+            let citations = [];
+            
+            works.forEach(work => {
+                const title = work['work-summary'][0].title.title.value;
+                const type = work['work-summary'][0]['type'];
+                const doi = work['external-ids']['external-id'].find(id => id['external-id-type'] === 'doi');
+                const link = doi ? `https://doi.org/${doi['external-id-value']}` : '#';
+                
+                if (doi) citations.push(doi['external-id-value']);
+                
+                const listItem = `<li><a href="${link}" target="_blank">${title}</a></li>`;
+                if (type.includes('journal')) journalList.innerHTML += listItem;
+                else if (type.includes('conference')) conferenceList.innerHTML += listItem;
+                else if (type.includes('book-chapter')) bookList.innerHTML += listItem;
+            });
+            
+            fetchCitationMetrics(citations);
+        }
+        
+        async function fetchCitationMetrics(dois) {
+            let totalCitations = 0;
+            let citationCounts = [];
+            for (let doi of dois) {
+                const response = await fetch(`https://api.crossref.org/works/${doi}`);
+                const data = await response.json();
+                const citations = data.message['is-referenced-by-count'] || 0;
+                citationCounts.push(citations);
+                totalCitations += citations;
+            }
+            
+            document.getElementById("total-citations").innerText = totalCitations;
+            citationCounts.sort((a, b) => b - a);
+            let hIndex = citationCounts.findIndex((c, i) => c < i + 1) || citationCounts.length;
+            document.getElementById("h-index").innerText = hIndex;
+        }
+        
+        fetchPublications();
+    </script>
+</body>
+</html>
