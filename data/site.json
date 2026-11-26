@@ -1,0 +1,405 @@
+{
+  "profile": {
+    "name": "Abhishek Yadav",
+    "role": "Information Systems Researcher",
+    "affiliationShort": "IIM Ahmedabad",
+    "affiliationFull": "Indian Institute of Management Ahmedabad — Centre for Digital Transformation",
+    "location": "Ahmedabad, India",
+    "railBio": "Research Assistant at IIM Ahmedabad. Working on text analytics, econometrics, and decision models.",
+    "emailUser": "abhishek.alagarasu",
+    "emailDomain": "gmail.com",
+    "orcid": "0009-0009-6293-0805",
+    "scholarUrl": "https://scholar.google.com/citations?user=JKWwouQAAAAJ&hl=en",
+    "researchGateUrl": "https://www.researchgate.net/profile/Abhishek-Yadav-142/",
+    "wosUrl": "https://www.webofscience.com/wos/author/record/MAI-2298-2025",
+    "linkedinUrl": "https://www.linkedin.com/in/abhishekyadavds/",
+    "githubUrl": "https://github.com/regiusherder",
+    "openTo": "PhD positions in Information Systems (2027) and research collaborations on AI governance or digital platforms."
+  },
+  "posts": [
+    {
+      "slug": "hyperbolic-fuzzy-genai-mcdm",
+      "date": "Aug 2026",
+      "isoDate": "2026-08-15",
+      "readTime": "4 min read",
+      "title": "Where Generative AI Helps—and Fails—in Multi-Criteria Decision Making",
+      "excerpt": "Notes from combining human expert panels with LLM-structured criteria in education access and SDG-5 policy studies.",
+      "tags": ["MCDM", "Generative AI", "Policy"],
+      "body": [
+        { "type": "p", "text": "In Multi-Criteria Decision Making (MCDM), gathering consistent pairwise judgments across 15 or more policy barriers is slow and noisy. Across our recent studies in Sustainable Development and IJCCC, we tested pairing human domain experts with generative AI evaluations inside a hyperbolic fuzzy framework." },
+        { "type": "h2", "text": "Why Hyperbolic Fuzzy Sets?" },
+        { "type": "p", "text": "Unlike crisp weights or simple triangular fuzzy numbers, hyperbolic fuzzy representations preserve hesitation margins when human experts and AI models diverge on edge criteria—making sensitivity analysis far more honest." },
+        { "type": "h2", "text": "Where LLMs Add Value—and Where They Don't" },
+        { "type": "p", "text": "Generative models excel at surfacing candidate criteria and structuring initial hierarchies across large policy corpora. However, final weighting and context-sensitive trade-offs still require human domain accountability." }
+      ]
+    },
+    {
+      "slug": "alteryx-to-python-snowflake",
+      "date": "Jun 2026",
+      "isoDate": "2026-06-20",
+      "readTime": "4 min read",
+      "title": "Replacing Legacy Actuarial Workbooks with Python, Snowflake, and FastAPI",
+      "excerpt": "What actually breaks when you move insurance underwriting and pricing from Excel and Alteryx into versioned code.",
+      "tags": ["Actuarial", "Snowflake", "FastAPI"],
+      "body": [
+        { "type": "p", "text": "Actuarial teams rely on spreadsheets for fast exploration, but spreadsheets become fragile the moment partner APIs need real-time quotes or auditability." },
+        { "type": "h2", "text": "What Worked in Practice" },
+        { "type": "p", "text": "Migrating recurring ETL from Alteryx and PostgreSQL to Python and Snowflake saved roughly an hour per workflow run, while exposing pricing and consent checks behind idempotent FastAPI endpoints let partners embed the purchase flow directly." }
+      ]
+    },
+    {
+      "slug": "static-citation-telemetry",
+      "date": "Nov 2026",
+      "isoDate": "2026-11-10",
+      "readTime": "3 min read",
+      "title": "Tracking Citations on Static GitHub Pages Without a Server",
+      "excerpt": "Using a weekly GitHub Action over ORCID, OpenAlex, and Crossref to keep a static academic site current.",
+      "tags": ["GitHub Pages", "OpenAlex", "ORCID"],
+      "body": [
+        { "type": "p", "text": "Most academic personal sites go stale shortly after they are deployed. Keeping publication lists and citation counts current usually means either manually editing HTML or running a fragile scraper." },
+        { "type": "h2", "text": "Scheduled Static Builds" },
+        { "type": "p", "text": "GitHub Pages only serves static files. A scheduled GitHub Action runs weekly using Python's standard library to query ORCID (0009-0009-6293-0805), OpenAlex, and Crossref, matching newly discovered DOIs against the 2025 ABDC list and committing updated static data back to the repository." },
+        { "type": "h2", "text": "Graceful Static Fallbacks" },
+        { "type": "p", "text": "Because the site is prerendered at build time, crawlers, reference managers, and visitors always see complete bibliographic records without waiting for client-side API calls." }
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "ntcs-2026",
+      "featured": false,
+      "role": "first",
+      "year": 2026,
+      "type": "article",
+      "title": "Candidate assessment in asynchronous video interviewing: A hybrid hyperbolic fuzzy integrated MCDM framework with generative AI expertise",
+      "authors": ["Yadav, A.", "Krishankumar, R."],
+      "journal": "New Trends in Computer Sciences",
+      "volume": "4",
+      "issue": "1",
+      "pages": "93–110",
+      "doi": "10.3846/ntcs.2026.26251",
+      "abdc": null,
+      "note": null
+    },
+    {
+      "id": "jcem-2026",
+      "featured": false,
+      "role": "first",
+      "year": 2026,
+      "type": "article",
+      "title": "Selection of optimal construction service provider: A combined decision framework with hyperbolic fuzzy data",
+      "authors": ["Yadav, A.", "Krishankumar, R.", "Ravichandran, K. S.", "Antuchevičienė, J.", "Zavadskas, E. K."],
+      "journal": "Journal of Civil Engineering and Management",
+      "volume": "32",
+      "issue": "4",
+      "pages": "475–488",
+      "doi": "10.3846/jcem.2026.26849",
+      "abdc": null,
+      "note": "JCR Q2 (IF 3.0)"
+    },
+    {
+      "id": "sd-2026",
+      "featured": true,
+      "role": "first",
+      "year": 2026,
+      "type": "article",
+      "title": "Analyzing Barriers to Discrimination Mitigation for Women's Empowerment to Achieve SDG 5–Gender Equality",
+      "authors": ["Yadav, A.", "Krishankumar, R.", "Ravichandran, K. S.", "Ecer, F."],
+      "journal": "Sustainable Development",
+      "volume": "34",
+      "issue": "S2",
+      "pages": "757–777",
+      "doi": "10.1002/sd.70356",
+      "abdc": "C",
+      "note": "JCR Q1 (IF 9.3) · Master's Thesis"
+    },
+    {
+      "id": "infor-2026",
+      "featured": false,
+      "role": "coauthor",
+      "year": 2026,
+      "type": "article",
+      "title": "Hyperbolic Fuzzy Decision Analytics-Driven Supplier Selection with Circular Economy Principles in the Aerated Concrete Industry",
+      "authors": ["Ecer, F.", "Yaşar, M.", "Krishankumar, R.", "Yadav, A.", "Ravichandran, K. S.", "Zavadskas, E. K."],
+      "journal": "Informatica",
+      "volume": null,
+      "issue": null,
+      "pages": "1–43",
+      "doi": "10.15388/26-INFOR641",
+      "abdc": null,
+      "note": "Advance online"
+    },
+    {
+      "id": "ijitdm-2026",
+      "featured": false,
+      "role": "coauthor",
+      "year": 2026,
+      "type": "article",
+      "title": "A Query-Based Evaluation of Green Batteries using Variance, CRITIC, and CoCoSo in a Hyperbolic Fuzzy Environment",
+      "authors": ["Dhruva, S.", "Yadav, A.", "Krishankumar, R.", "Kumari, R.", "Turskis, Z.", "Ravichandran, K. S."],
+      "journal": "International Journal of Information Technology & Decision Making",
+      "volume": "25",
+      "issue": "8",
+      "pages": "2807–2843",
+      "doi": "10.1142/S0219622026500768",
+      "abdc": "C",
+      "note": null
+    },
+    {
+      "id": "ijspm-2026",
+      "featured": false,
+      "role": "coauthor",
+      "year": 2026,
+      "type": "article",
+      "title": "Grading green building materials: A hyperbolic fuzzy framework for a sustainable hospital",
+      "authors": ["Krishankumar, R.", "Yadav, A.", "Ravichandran, K. S.", "Šliogerienė, J.", "Zavadskas, E. K."],
+      "journal": "International Journal of Strategic Property Management",
+      "volume": "30",
+      "issue": "2",
+      "pages": "166–179",
+      "doi": "10.3846/ijspm.2026.26871",
+      "abdc": "B",
+      "note": null
+    },
+    {
+      "id": "cmc-2026",
+      "featured": false,
+      "role": "coauthor",
+      "year": 2026,
+      "type": "article",
+      "title": "X-MalNet: A CNN-Based Malware Detection Model with Visual and Structural Interpretability",
+      "authors": ["Ganapathiyappan, K.", "Mohamed, H. G.", "Yadav, A.", "Chinnaswamy, G. A.", "Rehman, A. U.", "Hamam, H."],
+      "journal": "Computers, Materials & Continua",
+      "volume": "86",
+      "issue": "2",
+      "pages": "1–18",
+      "doi": "10.32604/cmc.2025.069951",
+      "abdc": null,
+      "note": null
+    },
+    {
+      "id": "ijccc-2025",
+      "featured": true,
+      "role": "first",
+      "year": 2025,
+      "type": "article",
+      "title": "Prioritising strategies to improve girls' access to quality education: A hybrid hyperbolic fuzzy MCDM framework with human and AI expertise",
+      "authors": ["Yadav, A.", "Krishankumar, R.", "Ravichandran, K. S.", "Zemlickienė, V.", "Turskis, Z."],
+      "journal": "International Journal of Computers Communications & Control",
+      "volume": "20",
+      "issue": "6",
+      "pages": null,
+      "doi": "10.15837/ijccc.2025.6.7240",
+      "abdc": null,
+      "note": "JCR Q1 · Master's Thesis"
+    },
+    {
+      "id": "chemselect-2025",
+      "featured": false,
+      "role": "first",
+      "year": 2025,
+      "type": "article",
+      "title": "Integrating Machine Learning and Molecular Modeling for Prediction of Anti-Chikungunya Flavonoids",
+      "authors": ["Yadav, A.", "Verma, S.", "Roy, D.", "Priya, T. S.", "Babu, K. S.", "Parashar, D.", "Cherian, S.", "Alagarasu, K."],
+      "journal": "ChemistrySelect",
+      "volume": "10",
+      "issue": "36",
+      "pages": "e02867",
+      "doi": "10.1002/slct.202502867",
+      "abdc": null,
+      "note": null
+    },
+    {
+      "id": "orf-bert-2025",
+      "featured": false,
+      "role": "first",
+      "year": 2025,
+      "type": "article",
+      "title": "Classifying AI vs. Human Content: Integrating BERT and Linguistic Features for Enhanced Classification",
+      "authors": ["Yadav, A.", "Mc, S. P."],
+      "journal": "Operations Research Forum",
+      "volume": "6",
+      "issue": "2",
+      "pages": "77",
+      "doi": "10.1007/s43069-025-00486-1",
+      "abdc": null,
+      "note": "Springer"
+    },
+    {
+      "id": "masi-2025",
+      "featured": false,
+      "role": "first",
+      "year": 2025,
+      "type": "article",
+      "title": "Prioritizing Sustainable City Factors: A Generative AI-Driven Fermatean Fuzzy Prioritization Framework",
+      "authors": ["Yadav, A."],
+      "journal": "Management Analytics and Social Insights",
+      "volume": "2",
+      "issue": "2",
+      "pages": "108–122",
+      "doi": "10.22105/masi.v2i2.71",
+      "abdc": null,
+      "note": null
+    },
+    {
+      "id": "asoc-2025",
+      "featured": true,
+      "role": "coauthor",
+      "year": 2025,
+      "type": "article",
+      "title": "Evaluating zero-carbon measures through a probabilistic hesitant fuzzy LOPCOW and WISP approach",
+      "authors": ["Krishankumar, R.", "Ecer, F.", "Korucuk, S.", "Aytekin, A.", "Yadav, A."],
+      "journal": "Applied Soft Computing",
+      "volume": "186",
+      "issue": null,
+      "pages": "114216",
+      "doi": "10.1016/j.asoc.2025.114216",
+      "abdc": null,
+      "note": "JCR Q1 (IF 7.8)"
+    },
+    {
+      "id": "orf-wheat-2024",
+      "featured": false,
+      "role": "first",
+      "year": 2024,
+      "type": "article",
+      "title": "A Comparative Study of Time Series, Machine Learning, and Deep Learning Models for Forecasting Global Price of Wheat",
+      "authors": ["Yadav, A."],
+      "journal": "Operations Research Forum",
+      "volume": "5",
+      "issue": "4",
+      "pages": "113",
+      "doi": "10.1007/s43069-024-00395-9",
+      "abdc": null,
+      "note": "Springer"
+    },
+    {
+      "id": "ccis-2024",
+      "featured": false,
+      "role": "coauthor",
+      "year": 2024,
+      "type": "inproceedings",
+      "title": "Optimized deep learning technique for the effective detection of windows PE malware",
+      "authors": ["Ganapathiyappan, K.", "Yadav, A."],
+      "journal": "Cyber Warfare, Security and Space Computing (CCIS)",
+      "volume": null,
+      "issue": null,
+      "pages": "359–370",
+      "doi": "10.1007/978-3-031-73494-6_27",
+      "abdc": null,
+      "note": "Springer"
+    }
+  ],
+  "conferences": [
+    {
+      "title": "Prioritizing Sustainable City Factors: A Generative AI-Driven Fermatean Fuzzy Prioritization Framework",
+      "venue": "ISFSEA 2025 Conference · International Society of Fuzzy Sets Extensions and Applications",
+      "location": "Online / International",
+      "date": "May 2025",
+      "doi": "10.22105/masi.v2i2.71"
+    },
+    {
+      "title": "Optimized Deep Learning Technique for the Effective Detection of Windows PE Malware",
+      "venue": "SpacSec'24 · School of Computer Science & Engineering, Manipal University Jaipur",
+      "location": "Jaipur, Rajasthan, India",
+      "date": "Feb 2024",
+      "doi": "10.1007/978-3-031-73494-6_27"
+    },
+    {
+      "title": "A Quantitative Exploration of College Students' Life Satisfaction",
+      "venue": "International Conference on Educational Professionalism (ICEP 2024) · Amrita Vishwa Vidyapeetham",
+      "location": "Coimbatore, Tamil Nadu, India",
+      "date": "Feb 2024",
+      "doi": null
+    }
+  ],
+  "projects": [
+    {
+      "kicker": "Python · Mechanistic Interpretability",
+      "title": "Indic MoE Expert Specialization",
+      "desc": "Testing whether Mixture-of-Experts routing specializes by Indic language family or script across OLMoE, Qwen1.5-MoE, and DeepSeek-V2-Lite.",
+      "url": "https://github.com/regiusherder/indic-moe-specialization"
+    },
+    {
+      "kicker": "Python · Sustainable Development (2026)",
+      "title": "Fuzzy Empowerment Framework",
+      "desc": "Hyperbolic fuzzy MCDM implementation analyzing barriers to discrimination mitigation for women's empowerment and SDG 5 policy.",
+      "url": "https://github.com/regiusherder/fuzzy-empowerment-framework"
+    },
+    {
+      "kicker": "Python · NTCS (2026)",
+      "title": "AVI Hyperbolic Fuzzy MCDM",
+      "desc": "Hybrid hyperbolic fuzzy integrated MCDM framework with generative AI expertise for candidate assessment in asynchronous video interviewing.",
+      "url": "https://github.com/regiusherder/AVI-HF-MCDM"
+    },
+    {
+      "kicker": "Python · ChemistrySelect (2025)",
+      "title": "ChikV EC50 Classification",
+      "desc": "Machine learning and molecular modeling pipeline for predicting anti-Chikungunya activity of flavonoid compounds.",
+      "url": "https://github.com/regiusherder/Chikv-EC50-Classification"
+    }
+  ],
+  "experience": [
+    {
+      "org": "Indian Institute of Management Ahmedabad (IIMA)",
+      "role": "Research Assistant (Full-time) · Centre for Digital Transformation",
+      "period": "Jul 2026 – Present",
+      "location": "Ahmedabad, Gujarat (In-person)",
+      "bullets": [
+        "Supporting analytics-driven research at the Centre for Digital Transformation across exploratory data analysis, econometrics, and secondary data analysis.",
+        "Applying NLP and Python-based text-analytics pipelines to large secondary datasets to support ongoing faculty research projects."
+      ]
+    },
+    {
+      "org": "Onsurity",
+      "role": "Actuarial Analyst (Oct 2025 – Jun 2026) · Actuarial Intern (Jun – Oct 2025)",
+      "period": "Jun 2025 – Jun 2026",
+      "location": "Bengaluru (In-person)",
+      "bullets": [
+        "Designed and shipped a full-stack, partner-embeddable B2B2C purchase platform (Python/FastAPI, React, Postgres, Docker/AWS) with a multi-vendor pricing engine, OTP consent, and an idempotent fulfillment pipeline behind an API gateway.",
+        "Modernized the data automation stack by migrating from Alteryx/PostgreSQL to Python/Snowflake, saving 1 hour per workflow run.",
+        "Trained GLM models on Akur8 for group health insurance pricing and deployed ad hoc underwriting REST APIs to Zoho Catalyst.",
+        "Built 10+ Zoho Deluge CRM automations, 2 Zapier marketing automations, 3+ internal AI POCs, and a lead pipeline generating 10,000+ verified leads/month.",
+        "As Intern: underwrote group health proposals worth over ₹1 Cr, modernized legacy Excel tools with Python modules, and built a Python Excel-to-API ingestion converter."
+      ]
+    },
+    {
+      "org": "Indian Institute of Management Bodh Gaya",
+      "role": "Research Intern · Mentorship: Dr. Raghunathan Krishankumar",
+      "period": "Aug 2024 – May 2025",
+      "location": "Remote",
+      "bullets": [
+        "Programmed Multi-Criteria Decision-Making (MCDM) models in Python, including hyperbolic and hesitant fuzzy extensions.",
+        "Contributed to manuscript writing and revision in LaTeX across multiple co-authored papers, resulting in several peer-reviewed publications."
+      ]
+    },
+    {
+      "org": "Hello AI — HAILabs.ai",
+      "role": "AI Intern",
+      "period": "Jan 2023 – Aug 2023",
+      "location": "Remote",
+      "bullets": [
+        "Aided in the design and development of an AI Tutor module for HAILabs.ai's website and learning platform.",
+        "Engineered the backend using FastAPI, RASA, MongoDB, and Python; experimented with RASA and OpenAI GPT-2 for conversational intelligence."
+      ]
+    }
+  ],
+  "education": {
+    "school": "Amrita Vishwa Vidyapeetham",
+    "degree": "Master of Science in Data Science · First Class with Distinction (CGPA: 8.18/10)",
+    "period": "2020 – 2025",
+    "thesis": "Comparing Generative AI and Human Expertise in Prioritizing Strategies to Enhance Education Access for Women and Girls: A Hyperbolic Fuzzy Integrated Multi-Criteria Approach",
+    "advisors": "Dr. K. S. Ravichandran (Advisor) & Dr. Raghunathan Krishankumar (Co-Advisor) — led to peer-reviewed publications in Sustainable Development (2026) and IJCCC (2025).",
+    "societies": "Student member of IEEE TEM (2024), member of ISFSEA, Class Representative (2024)."
+  },
+  "skills": [
+    { "group": "Languages & ML", "items": "Python, Java, SQL, Pandas, Scikit-Learn, TensorFlow, Matplotlib, PySpark, FastAPI" },
+    { "group": "Analytics & Big Data", "items": "Snowflake, Alteryx, Akur8 (GLM), Power BI, MS Excel, VBA, MongoDB, Hadoop" },
+    { "group": "Web, Cloud & Automation", "items": "React, PostgreSQL, Docker, AWS, Zoho CRM, Zoho Creator, Zoho Catalyst, Zoho Deluge, Zapier" }
+  ],
+  "credentials": [
+    { "title": "TOEFL iBT · Overall 110 / 120 (Band 5.5/6)", "meta": "July 2026", "detail": "Reading: 5/6 · Listening: 6/6 · Writing: 5.5/6 · Speaking: 5.5/6" },
+    { "title": "CS1 (Actuarial Statistics) & CB1 (Business Finance)", "meta": "Institute of Actuaries of India", "detail": "Core actuarial probability, statistical modeling, and corporate finance exams." },
+    { "title": "Natural Language Processing with Sequence Models & Deep Learning Specialization", "meta": "Coursera", "detail": "Sequence architectures, attention models, and neural network optimization." }
+  ]
+}
