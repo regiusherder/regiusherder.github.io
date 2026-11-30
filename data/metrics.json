@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-26T23:20:55Z",
+  "updated_at": "2026-11-30T06:42:39Z",
   "source": "ORCID + OpenAlex + Crossref",
   "orcid": "0009-0009-6293-0805",
   "total_publications": 14,
   "discovered_count": 0,
-  "total_citations": 51,
+  "total_citations": 53,
   "h_index": 5,
   "i10_index": 2,
   "yearly_citations": {
     "2024": 3,
     "2025": 10,
-    "2026": 32
+    "2026": 40
   },
   "discovered_works": [],
   "papers": {
@@ -35,19 +35,23 @@
       "oa_url": "https://journals.vilniustech.lt/index.php/JCEM/article/download/26849/13432",
       "abdc_2025": null,
       "abstract": "This study introduces an integrated decision-making framework for Construction Service Provider (CSP) selection, addressing limitations in traditional methods that prioritize cost over quality and holistic evaluation. The framework integrates \u201cHyperbolic Fuzzy Sets (HYFS)\u201d to capture uncertainties in expert opinions, a variance method to weigh expert reliability, the \u201cLogarithmic Percentage Change-driven Objective Weighting (LOPCOW)\u201d method to determine criterion weights, and the \u201cWeighted Aggregated Sum Product Assessment (WASPAS)\u201d algorithm to rank CSPs. A case study involving five construction companies and fifteen criteria was conducted to validate the proposed framework. The framework proposed in the study is able to effectively rank the CSPs, demonstrating practical utility in selecting an optimal CSP considering both qualitative and quantitative factors. Sensitivity analysis showed the framework is robust to changes in criterion weights. It is to be noted that, \u201cExperience\u201d, \u201cQuality of work\u201d, and \u201cTechnology and Innovation\u201d emerged as the top three categories of criterions influencing the selection process. The study contributes to the literature by introducing usage of HYFS to CSP selection problem, explicit computation of expert weights based on variance, LOPCOW for criterion weights, and an integrated HYFS-Variance-LOPCOW-WASPAS framework. The study offers a practical tool for stakeholders to move beyond cost-centric bidding, promoting fairness, efficiency, and accountability in project selection and various other decision-making contexts.",
-      "journal_2yr_citedness": 4.48,
+      "journal_2yr_citedness": 4.5,
       "journal_h_index": 86,
       "is_in_doaj": true,
       "is_core": true
     },
     "10.1002/sd.70356": {
-      "citations": 6,
-      "openalex_citations": 0,
+      "citations": 8,
+      "openalex_citations": 8,
       "crossref_citations": 6,
-      "is_oa": false,
-      "oa_url": null,
+      "is_oa": true,
+      "oa_url": "https://hdl.handle.net/11630/23399",
       "abdc_2025": "C",
-      "abstract": "ABSTRACT Achieving gender equality is crucial both as a fundamental human right and as a cornerstone of sustainable development. This study presents a decision\u2010making framework to support stakeholders, particularly policymakers, in achieving Sustainable Development Goal 5 (SDG 5) by identifying and addressing the barriers that perpetuate discrimination against women. The framework enables informed policy and intervention strategies by rank\u2010ordering potential barriers and analysing causal relationships among them. Employing a multi\u2010criteria decision\u2010making (MCDM) approach, the framework integrates Fermatean fuzzy sets to manage uncertainty, the logarithmic percentage change\u2010driven objective weighting (LOPCOW) method for weighting expert opinions, and the decision\u2010making trial and evaluation laboratory (DEMATEL) method for prioritization and causal analysis of the barriers, effectively capturing multi\u2010attitudinal perspectives on the issue. Key findings highlight that \u201cprevalence of traditional viewpoints\u201d and \u201clack of awareness regarding women's rights and policies\u201d are primary barriers, with causal impact analysis indicating that factors \u201clack of awareness regarding women's rights and policies,\u201d \u201ceconomic inequality\u201d and \u201clack of access to education and training\u201d stem from the causes \u201cprevalence of traditional viewpoints,\u201d \u201clack of effective laws and policy interventions\u201d, \u201cexplicit and implicit biases,\u201d and \u201clack of male engagement in gender equality.\u201d Sensitivity analysis confirms the decision framework's robustness and helps determine the barriers' final rank ordering. The framework proposed not only advances decision\u2010making in gender studies but also offers a readily applicable tool for policymakers focused on gender equality, making a valuable contribution to research on discrimination reduction strategies."
+      "abstract": "Achieving gender equality is crucial both as a fundamental human right and as a cornerstone of sustainable development. This study presents a decision\u2010making framework to support stakeholders, particularly policymakers, in achieving Sustainable Development Goal 5 (SDG 5) by identifying and addressing the barriers that perpetuate discrimination against women. The framework enables informed policy and intervention strategies by rank\u2010ordering potential barriers and analysing causal relationships among them. Employing a multi\u2010criteria decision\u2010making (MCDM) approach, the framework integrates Fermatean fuzzy sets to manage uncertainty, the logarithmic percentage change\u2010driven objective weighting (LOPCOW) method for weighting expert opinions, and the decision\u2010making trial and evaluation laboratory (DEMATEL) method for prioritization and causal analysis of the barriers, effectively capturing multi\u2010attitudinal perspectives on the issue. Key findings highlight that \u201cprevalence of traditional viewpoints\u201d and \u201clack of awareness regarding women's rights and policies\u201d are primary barriers, with causal impact analysis indicating that factors \u201clack of awareness regarding women's rights and policies,\u201d \u201ceconomic inequality\u201d and \u201clack of access to education and training\u201d stem from the causes \u201cprevalence of traditional viewpoints,\u201d \u201clack of effective laws and policy interventions\u201d, \u201cexplicit and implicit biases,\u201d and \u201clack of male engagement in gender equality.\u201d Sensitivity analysis confirms the decision framework's robustness and helps determine the barriers' final rank ordering. The framework proposed not only advances decision\u2010making in gender studies but also offers a readily applicable tool for policymakers focused on gender equality, making a valuable contribution to research on discrimination reduction strategies.",
+      "journal_2yr_citedness": 14.19,
+      "journal_h_index": 173,
+      "is_in_doaj": false,
+      "is_core": true
     },
     "10.15837/ijccc.2025.6.7240": {
       "citations": 1,
@@ -58,7 +62,7 @@
       "abdc_2025": null,
       "abstract": "Access to quality education for girls is one of the key targets of the United Nations\u2019 Sustainable Development Goals. This study has two major goals. First, this study proposes a hybrid decision framework that integrates hyperbolic fuzzy sets, multi-attitudinal variance, soft cluster rectangle, and integrated simple weighted sum product methods to prioritise strategies that improve access to quality education for girls. Second, this study explores the use of generative AI expertise in a multi-criteria decision-making framework that traditionally uses only human experts. The findings reveal \"Effectiveness\" to be the most important criterion when assessing the strategies and \"Health and Hygiene Interventions\" to be the most prioritised strategy. The findings also show a divergence of opinions between the AI experts and human experts in the extremes and alignment of opinions in the non-extremes. The study serves as a foundation for future research on integrating generative AI into decision-making frameworks while also providing policymakers with a structured approach to prioritising strategies for improving girls\u2019 education.",
       "journal_2yr_citedness": 3.27,
-      "journal_h_index": 54,
+      "journal_h_index": 55,
       "is_in_doaj": true,
       "is_core": true
     },
@@ -83,8 +87,8 @@
       "oa_url": null,
       "abdc_2025": null,
       "abstract": null,
-      "journal_2yr_citedness": 3.48,
-      "journal_h_index": 32,
+      "journal_2yr_citedness": 3.5,
+      "journal_h_index": 33,
       "is_in_doaj": false,
       "is_core": true
     },
@@ -105,8 +109,8 @@
       "oa_url": null,
       "abdc_2025": null,
       "abstract": null,
-      "journal_2yr_citedness": 3.48,
-      "journal_h_index": 32,
+      "journal_2yr_citedness": 3.5,
+      "journal_h_index": 33,
       "is_in_doaj": false,
       "is_core": true
     },
@@ -118,7 +122,7 @@
       "oa_url": "https://informatica.vu.lt/journal/INFORMATICA/article/1421/file/pdf",
       "abdc_2025": null,
       "abstract": "The research introduces a credible decision-support tool for dealing with uncertainty for supplier selection in the aerated concrete industry. The developed framework includes criteria selection, determination of expert and criterion weights, and alternative ranking within a hyperbolic fuzzy environment. Criteria selection is done via the Laplacian score. Expert weights are methodically determined via entropy measure. Criteria are weighted using the LOPCOW and RANCOM methods, and alternatives are ranked using the hyperbolic extension of the DEPART method. The model is employed to solve a circular supplier selection problem in the aerated concrete industry. Comprehensive sensitivity and comparison checks are conducted.",
-      "journal_2yr_citedness": 5.68,
+      "journal_2yr_citedness": 5.7,
       "journal_h_index": 60,
       "is_in_doaj": false,
       "is_core": true
@@ -131,7 +135,7 @@
       "oa_url": null,
       "abdc_2025": "C",
       "abstract": "This paper presents a novel framework for prioritization of green batteries by considering sustainability criteria encompassing socio-economic-environmental-technical aspects. Previous studies on green batteries bring out two questions \u2014 what is the importance of sustainable criteria in ranking green batteries and what is the priority of green batteries based on user demand. Since the answers to these questions are subtle, we gain motivation and present an integrated hyperbolic fuzzy-based decision framework that methodically calculates experts\u2019 weights, criteria weights, and customized ranks of batteries. Sustainable criteria considered in this paper are obtained from the literature and expert advice as energy density, lifespan/cycle stability, efficiency, charge\u2013discharge rate, availability, recyclability, scalability, temperature sensitivity, cost, and environmental impact of materials. Qualitative rating is interpreted as hyperbolic fuzzy value, followed by variance method is applied for determining experts\u2019 weights, weighted CRITIC is presented for criteria weights, and query-based rank algorithm is put forward for customized ranking of batteries. Requirement from stakeholders in terms of criteria set is obtained and it is embedded in the CoCoSo formulation for gaining customized ranks. Practicality is demonstrated by considering a case example along with scenario-based query gathering from stakeholders that led following inferences viz., charge/discharge rate and lifespan being top two criteria with Lithium Iron Phosphate and Nickel Metal Hydride batteries being top two batteries. Finally, the pros and cons of the developed framework are presented for aiding policymakers\u2019 choices.",
-      "journal_2yr_citedness": 2.78,
+      "journal_2yr_citedness": 2.8,
       "journal_h_index": 72,
       "is_in_doaj": false,
       "is_core": true
@@ -145,7 +149,7 @@
       "abdc_2025": "B",
       "abstract": "Sustainable hospitals require careful selection of green building materials (GBMs) to reduce eco-impact and improve resilience. This is crucial as hospitals consume significant resources and their material choices influence durability, availability, and indoor air quality. Existing studies did not model uncertainty effectively, calculate experts\u2019 weights methodically, and determine personalized/combined ranks of GBMs. This paper aims to address these gaps by developing an integrated decision framework that evaluates factors/criteria, assigns importance values, and ranks GBMs systematically. The methodology combines hyperbolic fuzzy data with attitudinal variance, LOPCOW, and choice-based WISP methods to determine experts\u2019 weights, factor importance, and material grades. The proposed rank algorithm produces both personalized and cumulative grades. Results show durability, material availability, and indoor air quality as the top three factors, with hempcrete, cross-laminated timber, and rammed earth as the leading GBMs. This framework contributes by offering stakeholders a rational, uncertainty-resilient tool for sustainable hospital design.",
       "journal_2yr_citedness": 2.43,
-      "journal_h_index": 55,
+      "journal_h_index": 56,
       "is_in_doaj": true,
       "is_core": true
     },
@@ -157,8 +161,8 @@
       "oa_url": "https://doi.org/10.32604/cmc.2025.069951",
       "abdc_2025": null,
       "abstract": "The escalating complexity of modern malware continues to undermine the effectiveness of traditional signature-based detection techniques, which are often unable to adapt to rapidly evolving attack patterns. To address these challenges, this study proposes X-MalNet, a lightweight Convolutional Neural Network (CNN) framework designed for static malware classification through image-based representations of binary executables. By converting malware binaries into grayscale images, the model extracts distinctive structural and texture-level features that signify malicious intent, thereby eliminating the dependence on manual feature engineering or dynamic behavioral analysis. Built upon a modified AlexNet architecture, X-MalNet employs transfer learning to enhance generalization and reduce computational cost, enabling efficient training and deployment on limited hardware resources. To promote interpretability and transparency, the framework integrates Gradient-weighted Class Activation Mapping (Grad-CAM) and Deep SHapley Additive exPlanations (DeepSHAP), offering spatial and pixel-level visualizations that reveal how specific image regions influence classification outcomes. These explainability components support security analysts in validating the model\u2019s reasoning, strengthening confidence in AI-assisted malware detection. Comprehensive experiments on the Malimg and Malevis benchmark datasets confirm the superior performance of X-MalNet, achieving classification accuracies of 99.15% and 98.72%, respectively. Further robustness evaluations using Fast Gradient Sign Method (FGSM) and Projected Gradient Descent (PGD) adversarial attacks demonstrate the model\u2019s resilience against perturbed inputs. In conclusion, X-MalNet emerges as a scalable, interpretable, and robust malware detection framework that effectively balances accuracy, efficiency, and explainability. Its lightweight design and adversarial stability position it as a promising solution for real-world cybersecurity deployments, advancing the development of trustworthy, automated, and transparent malware classification systems.",
-      "journal_2yr_citedness": 5.1,
-      "journal_h_index": 91,
+      "journal_2yr_citedness": 5.11,
+      "journal_h_index": 92,
       "is_in_doaj": false,
       "is_core": true
     },
@@ -170,8 +174,8 @@
       "oa_url": "https://hdl.handle.net/11630/24323",
       "abdc_2025": null,
       "abstract": null,
-      "journal_2yr_citedness": 10.3,
-      "journal_h_index": 252,
+      "journal_2yr_citedness": 10.32,
+      "journal_h_index": 253,
       "is_in_doaj": false,
       "is_core": true
     },
