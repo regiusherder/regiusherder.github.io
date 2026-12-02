@@ -1276,3 +1276,167 @@ section:last-of-type {
     scroll-behavior: auto;
   }
 }
+
+/* UX refinements (v12) */
+::selection {
+  background: var(--inv-bg);
+  color: var(--inv-text);
+}
+
+.card,
+.pub-row {
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--border-strong);
+  box-shadow: 2px 2px 0 var(--border);
+}
+
+.pub-row:hover {
+  background: var(--surface-alt);
+}
+
+.rail-link {
+  transition: color 0.12s ease, padding-left 0.12s ease;
+}
+
+.rail-link:hover,
+.rail-link.active {
+  padding-left: 4px;
+}
+
+.icon-key:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--border-strong);
+}
+
+.icon-key:active {
+  transform: translate(2px, 2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* More refinements (v13) */
+.pub-title,
+.project-title,
+.sec-title,
+.hero-role {
+  text-wrap: balance;
+}
+
+.pub-abstract p,
+.project-desc,
+.hero-bio {
+  text-wrap: pretty;
+}
+
+/* Give row-hover background breathing room without shifting layout */
+.pub-row {
+  margin: 0 -10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+/* Mobile nav: underline marks the active section */
+.mobile-nav-scroll a {
+  border-bottom: 2px solid transparent;
+  transition: color 0.12s ease, border-color 0.12s ease;
+}
+
+.mobile-nav-scroll a.active {
+  border-bottom-color: var(--accent);
+}
+
+.pub-abstract summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.pub-abstract summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Section title gets a short typewriter rule */
+.sec-head {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Thin, theme-matched scrollbars */
+html {
+  scrollbar-color: var(--border-strong) var(--bg);
+  scrollbar-width: thin;
+}
+
+@media (max-width: 680px) {
+  .pub-row {
+    margin: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .sec-title {
+    font-size: 1.4rem;
+  }
+}
+
+@media print {
+  .mobile-nav,
+  .rail-actions,
+  .icon-dock,
+  .rail-nav {
+    display: none !important;
+  }
+
+  .shell {
+    display: block;
+  }
+
+  .sidebar {
+    position: static;
+    max-height: none;
+    border: none;
+  }
+
+  section {
+    break-inside: avoid-page;
+  }
+}
+
+/* Fix: citation bars were squashed by their labels, so heights weren't proportional */
+.bar-chart {
+  margin: 22px 0 22px;
+}
+
+.bar-col {
+  position: relative;
+}
+
+.bar-fill {
+  flex: none;
+}
+
+.bar-num {
+  flex: none;
+  line-height: 1;
+}
+
+.bar-yr {
+  position: absolute;
+  bottom: -20px;
+  line-height: 1;
+}
+
+/* Photos: show more of the subject */
+.photo-thumb img {
+  object-position: center 60%;
+}
