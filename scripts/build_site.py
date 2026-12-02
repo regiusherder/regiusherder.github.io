@@ -337,7 +337,7 @@ def build_index() -> None:
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-{head_common("Abhishek Yadav — Information Systems Researcher, IIM Ahmedabad", "Abhishek Yadav — Information Systems Researcher at IIM Ahmedabad (Centre for Digital Transformation). Research in AI governance, decision science, applied NLP, and econometrics.", "https://regiusherder.github.io/", "assets/css/styles.css?v=11")}
+{head_common("Abhishek Yadav — Information Systems Researcher, IIM Ahmedabad", "Abhishek Yadav — Information Systems Researcher at IIM Ahmedabad (Centre for Digital Transformation). Research in AI governance, decision science, applied NLP, and econometrics.", "https://regiusherder.github.io/", "assets/css/styles.css?v=14")}
   <script type="application/ld+json">
   {{
     "@context": "https://schema.org",
@@ -358,6 +358,7 @@ def build_index() -> None:
       "https://orcid.org/0009-0009-6293-0805",
       "https://www.researchgate.net/profile/Abhishek-Yadav-142/",
       "https://www.webofscience.com/wos/author/record/MAI-2298-2025",
+      "https://www.scopus.com/authid/detail.uri?authorId=59406070400",
       "https://www.linkedin.com/in/abhishekyadavds/",
       "https://github.com/regiusherder"
     ]
@@ -434,6 +435,10 @@ def build_index() -> None:
           <a class="icon-key" href="{e(p['wosUrl'])}" target="_blank" rel="noopener" title="Web of Science">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
             <span>WoS</span>
+          </a>
+          <a class="icon-key" href="{e(p['scopusUrl'])}" target="_blank" rel="noopener" title="Scopus Author ID 59406070400">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6M11 8v6"/></svg>
+            <span>Scopus</span>
           </a>
           <a class="icon-key" href="{e(p['linkedinUrl'])}" target="_blank" rel="noopener" title="LinkedIn">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a2.5 2.5 0 0 1 5 0v3"/></svg>
