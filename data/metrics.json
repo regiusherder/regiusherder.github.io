@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T06:42:50Z",
+  "updated_at": "2026-12-09T18:20:56Z",
   "source": "ORCID + OpenAlex + Crossref",
   "orcid": "0009-0009-6293-0805",
-  "total_publications": 15,
-  "discovered_count": 1,
+  "total_publications": 16,
+  "discovered_count": 2,
   "total_citations": 54,
   "h_index": 5,
   "i10_index": 2,
@@ -33,6 +33,28 @@
       ],
       "abdc": null,
       "note": null
+    },
+    {
+      "id": "10-3846-ijspm-2026-29284",
+      "role": "first",
+      "type": "article",
+      "doi": "10.3846/ijspm.2026.29284",
+      "title": "A hybrid framework combining random forest and soft cluster rectangle for real estate decisions",
+      "year": 2026,
+      "journal": "International Journal of Strategic Property Management",
+      "volume": "30",
+      "issue": "5",
+      "pages": "448\u2013468",
+      "authors": [
+        "Yadav, A.",
+        "Krishankumar, R.",
+        "Ghatak, S. K.",
+        "Antuchevi\u010dien\u0117, J.",
+        "Zavadskas, E. K.",
+        "Ravichandran, K. S."
+      ],
+      "abdc": "B",
+      "note": "DOAJ"
     }
   ],
   "papers": {
@@ -57,20 +79,20 @@
       "oa_url": "https://journals.vilniustech.lt/index.php/JCEM/article/download/26849/13432",
       "abdc_2025": null,
       "abstract": "This study introduces an integrated decision-making framework for Construction Service Provider (CSP) selection, addressing limitations in traditional methods that prioritize cost over quality and holistic evaluation. The framework integrates \u201cHyperbolic Fuzzy Sets (HYFS)\u201d to capture uncertainties in expert opinions, a variance method to weigh expert reliability, the \u201cLogarithmic Percentage Change-driven Objective Weighting (LOPCOW)\u201d method to determine criterion weights, and the \u201cWeighted Aggregated Sum Product Assessment (WASPAS)\u201d algorithm to rank CSPs. A case study involving five construction companies and fifteen criteria was conducted to validate the proposed framework. The framework proposed in the study is able to effectively rank the CSPs, demonstrating practical utility in selecting an optimal CSP considering both qualitative and quantitative factors. Sensitivity analysis showed the framework is robust to changes in criterion weights. It is to be noted that, \u201cExperience\u201d, \u201cQuality of work\u201d, and \u201cTechnology and Innovation\u201d emerged as the top three categories of criterions influencing the selection process. The study contributes to the literature by introducing usage of HYFS to CSP selection problem, explicit computation of expert weights based on variance, LOPCOW for criterion weights, and an integrated HYFS-Variance-LOPCOW-WASPAS framework. The study offers a practical tool for stakeholders to move beyond cost-centric bidding, promoting fairness, efficiency, and accountability in project selection and various other decision-making contexts.",
-      "journal_2yr_citedness": 4.54,
-      "journal_h_index": 87,
+      "journal_2yr_citedness": 4.55,
+      "journal_h_index": 88,
       "is_in_doaj": true,
       "is_core": true
     },
     "10.1002/sd.70356": {
       "citations": 8,
       "openalex_citations": 8,
-      "crossref_citations": 6,
+      "crossref_citations": 7,
       "is_oa": true,
       "oa_url": "https://hdl.handle.net/11630/23399",
       "abdc_2025": "C",
       "abstract": "Achieving gender equality is crucial both as a fundamental human right and as a cornerstone of sustainable development. This study presents a decision\u2010making framework to support stakeholders, particularly policymakers, in achieving Sustainable Development Goal 5 (SDG 5) by identifying and addressing the barriers that perpetuate discrimination against women. The framework enables informed policy and intervention strategies by rank\u2010ordering potential barriers and analysing causal relationships among them. Employing a multi\u2010criteria decision\u2010making (MCDM) approach, the framework integrates Fermatean fuzzy sets to manage uncertainty, the logarithmic percentage change\u2010driven objective weighting (LOPCOW) method for weighting expert opinions, and the decision\u2010making trial and evaluation laboratory (DEMATEL) method for prioritization and causal analysis of the barriers, effectively capturing multi\u2010attitudinal perspectives on the issue. Key findings highlight that \u201cprevalence of traditional viewpoints\u201d and \u201clack of awareness regarding women's rights and policies\u201d are primary barriers, with causal impact analysis indicating that factors \u201clack of awareness regarding women's rights and policies,\u201d \u201ceconomic inequality\u201d and \u201clack of access to education and training\u201d stem from the causes \u201cprevalence of traditional viewpoints,\u201d \u201clack of effective laws and policy interventions\u201d, \u201cexplicit and implicit biases,\u201d and \u201clack of male engagement in gender equality.\u201d Sensitivity analysis confirms the decision framework's robustness and helps determine the barriers' final rank ordering. The framework proposed not only advances decision\u2010making in gender studies but also offers a readily applicable tool for policymakers focused on gender equality, making a valuable contribution to research on discrimination reduction strategies.",
-      "journal_2yr_citedness": 14.45,
+      "journal_2yr_citedness": 14.49,
       "journal_h_index": 173,
       "is_in_doaj": false,
       "is_core": true
@@ -83,7 +105,7 @@
       "oa_url": "https://univagora.ro/jour/index.php/ijccc/article/download/7240/2407",
       "abdc_2025": null,
       "abstract": "Access to quality education for girls is one of the key targets of the United Nations\u2019 Sustainable Development Goals. This study has two major goals. First, this study proposes a hybrid decision framework that integrates hyperbolic fuzzy sets, multi-attitudinal variance, soft cluster rectangle, and integrated simple weighted sum product methods to prioritise strategies that improve access to quality education for girls. Second, this study explores the use of generative AI expertise in a multi-criteria decision-making framework that traditionally uses only human experts. The findings reveal \"Effectiveness\" to be the most important criterion when assessing the strategies and \"Health and Hygiene Interventions\" to be the most prioritised strategy. The findings also show a divergence of opinions between the AI experts and human experts in the extremes and alignment of opinions in the non-extremes. The study serves as a foundation for future research on integrating generative AI into decision-making frameworks while also providing policymakers with a structured approach to prioritising strategies for improving girls\u2019 education.",
-      "journal_2yr_citedness": 3.58,
+      "journal_2yr_citedness": 3.61,
       "journal_h_index": 55,
       "is_in_doaj": true,
       "is_core": true
@@ -109,8 +131,8 @@
       "oa_url": null,
       "abdc_2025": null,
       "abstract": null,
-      "journal_2yr_citedness": 3.5,
-      "journal_h_index": 32,
+      "journal_2yr_citedness": 3.51,
+      "journal_h_index": 33,
       "is_in_doaj": false,
       "is_core": true
     },
@@ -131,8 +153,8 @@
       "oa_url": null,
       "abdc_2025": null,
       "abstract": null,
-      "journal_2yr_citedness": 3.5,
-      "journal_h_index": 32,
+      "journal_2yr_citedness": 3.51,
+      "journal_h_index": 33,
       "is_in_doaj": false,
       "is_core": true
     },
@@ -145,7 +167,7 @@
       "abdc_2025": null,
       "abstract": "The research introduces a credible decision-support tool for dealing with uncertainty for supplier selection in the aerated concrete industry. The developed framework includes criteria selection, determination of expert and criterion weights, and alternative ranking within a hyperbolic fuzzy environment. Criteria selection is done via the Laplacian score. Expert weights are methodically determined via entropy measure. Criteria are weighted using the LOPCOW and RANCOM methods, and alternatives are ranked using the hyperbolic extension of the DEPART method. The model is employed to solve a circular supplier selection problem in the aerated concrete industry. Comprehensive sensitivity and comparison checks are conducted.",
       "journal_2yr_citedness": 5.71,
-      "journal_h_index": 60,
+      "journal_h_index": 61,
       "is_in_doaj": false,
       "is_core": true
     },
@@ -158,7 +180,7 @@
       "abdc_2025": "C",
       "abstract": "This paper presents a novel framework for prioritization of green batteries by considering sustainability criteria encompassing socio-economic-environmental-technical aspects. Previous studies on green batteries bring out two questions \u2014 what is the importance of sustainable criteria in ranking green batteries and what is the priority of green batteries based on user demand. Since the answers to these questions are subtle, we gain motivation and present an integrated hyperbolic fuzzy-based decision framework that methodically calculates experts\u2019 weights, criteria weights, and customized ranks of batteries. Sustainable criteria considered in this paper are obtained from the literature and expert advice as energy density, lifespan/cycle stability, efficiency, charge\u2013discharge rate, availability, recyclability, scalability, temperature sensitivity, cost, and environmental impact of materials. Qualitative rating is interpreted as hyperbolic fuzzy value, followed by variance method is applied for determining experts\u2019 weights, weighted CRITIC is presented for criteria weights, and query-based rank algorithm is put forward for customized ranking of batteries. Requirement from stakeholders in terms of criteria set is obtained and it is embedded in the CoCoSo formulation for gaining customized ranks. Practicality is demonstrated by considering a case example along with scenario-based query gathering from stakeholders that led following inferences viz., charge/discharge rate and lifespan being top two criteria with Lithium Iron Phosphate and Nickel Metal Hydride batteries being top two batteries. Finally, the pros and cons of the developed framework are presented for aiding policymakers\u2019 choices.",
       "journal_2yr_citedness": 2.82,
-      "journal_h_index": 72,
+      "journal_h_index": 73,
       "is_in_doaj": false,
       "is_core": true
     },
@@ -170,20 +192,20 @@
       "oa_url": "https://journals.vilniustech.lt/index.php/IJSPM/article/download/26871/13495",
       "abdc_2025": "B",
       "abstract": "Sustainable hospitals require careful selection of green building materials (GBMs) to reduce eco-impact and improve resilience. This is crucial as hospitals consume significant resources and their material choices influence durability, availability, and indoor air quality. Existing studies did not model uncertainty effectively, calculate experts\u2019 weights methodically, and determine personalized/combined ranks of GBMs. This paper aims to address these gaps by developing an integrated decision framework that evaluates factors/criteria, assigns importance values, and ranks GBMs systematically. The methodology combines hyperbolic fuzzy data with attitudinal variance, LOPCOW, and choice-based WISP methods to determine experts\u2019 weights, factor importance, and material grades. The proposed rank algorithm produces both personalized and cumulative grades. Results show durability, material availability, and indoor air quality as the top three factors, with hempcrete, cross-laminated timber, and rammed earth as the leading GBMs. This framework contributes by offering stakeholders a rational, uncertainty-resilient tool for sustainable hospital design.",
-      "journal_2yr_citedness": 2.41,
-      "journal_h_index": 56,
+      "journal_2yr_citedness": 2.45,
+      "journal_h_index": 57,
       "is_in_doaj": true,
       "is_core": true
     },
     "10.32604/cmc.2025.069951": {
       "citations": 1,
       "openalex_citations": 1,
-      "crossref_citations": 0,
+      "crossref_citations": 1,
       "is_oa": true,
       "oa_url": "https://cdn.techscience.cn/files/cmc/2025/TSP_CMC-86-2/TSP_CMC_69951/TSP_CMC_69951.pdf",
       "abdc_2025": null,
       "abstract": "The escalating complexity of modern malware continues to undermine the effectiveness of traditional signature-based detection techniques, which are often unable to adapt to rapidly evolving attack patterns. To address these challenges, this study proposes X-MalNet, a lightweight Convolutional Neural Network (CNN) framework designed for static malware classification through image-based representations of binary executables. By converting malware binaries into grayscale images, the model extracts distinctive structural and texture-level features that signify malicious intent, thereby eliminating the dependence on manual feature engineering or dynamic behavioral analysis. Built upon a modified AlexNet architecture, X-MalNet employs transfer learning to enhance generalization and reduce computational cost, enabling efficient training and deployment on limited hardware resources. To promote interpretability and transparency, the framework integrates Gradient-weighted Class Activation Mapping (Grad-CAM) and Deep SHapley Additive exPlanations (DeepSHAP), offering spatial and pixel-level visualizations that reveal how specific image regions influence classification outcomes. These explainability components support security analysts in validating the model\u2019s reasoning, strengthening confidence in AI-assisted malware detection. Comprehensive experiments on the Malimg and Malevis benchmark datasets confirm the superior performance of X-MalNet, achieving classification accuracies of 99.15% and 98.72%, respectively. Further robustness evaluations using Fast Gradient Sign Method (FGSM) and Projected Gradient Descent (PGD) adversarial attacks demonstrate the model\u2019s resilience against perturbed inputs. In conclusion, X-MalNet emerges as a scalable, interpretable, and robust malware detection framework that effectively balances accuracy, efficiency, and explainability. Its lightweight design and adversarial stability position it as a promising solution for real-world cybersecurity deployments, advancing the development of trustworthy, automated, and transparent malware classification systems.",
-      "journal_2yr_citedness": 5.13,
+      "journal_2yr_citedness": 5.14,
       "journal_h_index": 93,
       "is_in_doaj": false,
       "is_core": true
@@ -196,7 +218,7 @@
       "oa_url": "https://hdl.handle.net/11630/24323",
       "abdc_2025": null,
       "abstract": null,
-      "journal_2yr_citedness": 10.4,
+      "journal_2yr_citedness": 10.42,
       "journal_h_index": 254,
       "is_in_doaj": false,
       "is_core": true
@@ -223,9 +245,22 @@
       "abdc_2025": null,
       "abstract": "The aim of this study is to determine the most appropriate investment strategies for Green IoT investments in the context of smart production systems. For this purpose, an original fuzzy decision model has been developed within the framework of the multi-criteria decision making approach. In the proposed model, criteria weights are calculated in the first stage, and then alternative investments are listed. Hyperbolic fuzzy sets (HyFS) have been preferred in order to process uncertainty in a two-dimensional flexible manner in the model. In addition, regret measures and reliability (Cronbach) analysis have been used in the calculation of expert and criterion weights to provide objectivity to the method. Investment ranking was performed in the HyFS environment with the simple ranking process (SRP) algorithm. The main contributions of the study include taking into account the interaction between criteria, creating customized investment rankings, and effectively managing uncertainty in investment decisions. According to the findings, while the most critical indicator in determining the performance of green IoT investments is material usage, energy efficiency also plays an important role. Among the alternative investments, circular supply chain and logistics systems and smart automation-based factory infrastructures stand out.",
       "journal_2yr_citedness": 0.42,
-      "journal_h_index": 355,
+      "journal_h_index": 353,
       "is_in_doaj": false,
       "is_core": false
+    },
+    "10.3846/ijspm.2026.29284": {
+      "citations": 0,
+      "openalex_citations": 0,
+      "crossref_citations": 0,
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.3846/ijspm.2026.29284",
+      "abdc_2025": "B",
+      "abstract": "House sale prices are a key indicator of a property\u2019s intrinsic value, making it crucial for real estate stakeholders to understand the factors that influence them. This study combines a machine learning approach with a multi-criteria decision-making method to prioritize these factors, combining both quantitative and qualitative information for improved decision-making. The study uses mean permutation importance from a Random Forest (RF) model to measure how much each feature impacts house sale prices. Expert opinions from a panel of seven domain specialists are collected and the SCR weights are aggregated across experts using a geometric-mean rank-fusion. Inter-rater agreement is assessed via Kendall\u2019s W (W = 0.3061, p = 0.0454), and \u2018interior living area & quality\u2019 is shown to rank first in the combined RF\u2013SCR ranking under alternative fusion rules and in every leave-one-expert-out scenario, while the order of the remaining factors depends on the fusion rule. Findings infer that RF and SCR methods ranks \u2018interior living area & quality\u2019 as top factor, while \u2018additional amenities & outbuildings\u2019 and \u2018temporal & transaction factors\u2019 are next two from RF method, and \u2018neighbourhood & zoning\u2019 and \u2018site attributes\u2019 are next two from SCR. These results clarify that consideration of both market cues and subjective experiential cues are essential in real estate decisions.",
+      "journal_2yr_citedness": 2.45,
+      "journal_h_index": 57,
+      "is_in_doaj": true,
+      "is_core": true
     }
   }
 }
