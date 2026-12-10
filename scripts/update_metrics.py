@@ -244,15 +244,18 @@ def extract_metadata(doi: str, oa_data: dict | None, cr_data: dict | None) -> di
             parts = ((msg.get("issued") or {}).get("date-parts") or [[]])[0]
             if parts:
                 year = parts[0]
-        if not authors and msg.get("author"):
-            for a in msg["author"]:
-                fam = a.get("family", "")
-                giv = a.get("given", "")
-                if fam and giv:
-                    initials = " ".join(f"{p[0]}." for p in giv.split() if p)
-                    authors.append(f"{fam}, {initials}")
-                elif fam:
-                    authors.append(fam)
+        cr_authors: list[str] = []
+        for a in msg.get("author") or []:
+            fam = html.unescape(a.get("family", ""))
+            giv = html.unescape(a.get("given", ""))
+            if fam and giv:
+                initials = " ".join(f"{p[0]}." for p in giv.split() if p)
+                cr_authors.append(f"{fam}, {initials}")
+            elif fam:
+                cr_authors.append(fam)
+        # Crossref keeps diacritics/entities more faithfully than OpenAlex display names
+        if cr_authors and len(cr_authors) >= len(authors):
+            authors = cr_authors
 
     authors = [fix_author(a) for a in authors]
     return {
