@@ -6,6 +6,7 @@ Uses only the Python standard library so it runs in GitHub Actions with zero set
 
 from __future__ import annotations
 
+import html
 import json
 import urllib.error
 import urllib.parse
@@ -180,6 +181,20 @@ def reconstruct_abstract(inv_idx: dict | None, cr_data: dict | None) -> str | No
     return None
 
 
+# Upstream records sometimes carry broken characters (e.g. "Y�ksel", "Din&ccedil;er").
+AUTHOR_FIXES = {
+    "Y�ksel": "Yüksel",
+    "Dinçer": "Dinçer",
+}
+
+
+def fix_author(name: str) -> str:
+    name = html.unescape(name)
+    for bad, good in AUTHOR_FIXES.items():
+        name = name.replace(bad, good)
+    return name
+
+
 def extract_metadata(doi: str, oa_data: dict | None, cr_data: dict | None) -> dict:
     title = ""
     year = None
@@ -239,6 +254,7 @@ def extract_metadata(doi: str, oa_data: dict | None, cr_data: dict | None) -> di
                 elif fam:
                     authors.append(fam)
 
+    authors = [fix_author(a) for a in authors]
     return {
         "id": doi.replace("/", "-").replace(".", "-"),
         "role": "first" if authors and authors[0].startswith("Yadav") else "coauthor",
@@ -333,7 +349,12 @@ def main() -> None:
         if norm_doi(doi) not in curated_map:
             meta = extract_metadata(doi, oa_data, cr_data)
             meta["abdc"] = abdc_rating
-            meta["note"] = "DOAJ" if src_metrics.get("is_in_doaj") else None
+            is_preprint = doi.lower().startswith("10.2139/ssrn.") or (
+                ((cr_data or {}).get("message") or {}).get("subtype") == "preprint"
+            )
+            meta["note"] = (
+                "Preprint" if is_preprint else ("DOAJ" if src_metrics.get("is_in_doaj") else None)
+            )
             discovered_works.append(meta)
 
     counts = [p["citations"] for p in papers.values()]
