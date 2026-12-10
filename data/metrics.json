@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:10:52Z",
+  "updated_at": "2026-12-10T18:13:05Z",
   "source": "ORCID + OpenAlex + Crossref",
   "orcid": "0009-0009-6293-0805",
   "total_publications": 16,
@@ -25,11 +25,11 @@
       "issue": null,
       "pages": null,
       "authors": [
-        "Yuksel, S.",
-        "er, H. D. c.",
+        "Y\u00fcksel, S.",
+        "Din\u00e7er, H.",
         "Krishankumar, R.",
         "Yadav, A.",
-        "Ravichandran, K. S."
+        "Ravichandran, K."
       ],
       "abdc": null,
       "note": "Preprint"
