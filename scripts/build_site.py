@@ -42,7 +42,7 @@ def generate_og_card() -> None:
     draw.text((96, 130), p["name"], fill="#141619", font=font_lg)
     draw.text((96, 220), f"{p['role']} · {p['affiliationShort']}", fill="#141619", font=font_md)
     draw.text((96, 290), "AI Governance · Human-AI Decision Analytics · Applied NLP", fill="#4b525c", font=font_md)
-    draw.text((96, 480), "regiusherder.github.io  |  ORCID 0009-0009-6293-0805", fill="#5c6470", font=font_sm)
+    draw.text((96, 480), "abhishekyadav.fyi  |  ORCID 0009-0009-6293-0805", fill="#5c6470", font=font_sm)
     img.save(out)
 
 
@@ -217,11 +217,11 @@ def head_common(title: str, desc: str, canonical: str, css_href: str) -> str:
   <meta property="og:description" content="{e(desc)}" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="{e(canonical)}" />
-  <meta property="og:image" content="https://regiusherder.github.io/assets/img/og-card.png" />
+  <meta property="og:image" content="https://abhishekyadav.fyi/assets/img/og-card.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{e(title)}" />
   <meta name="twitter:description" content="{e(desc)}" />
-  <meta name="twitter:image" content="https://regiusherder.github.io/assets/img/og-card.png" />
+  <meta name="twitter:image" content="https://abhishekyadav.fyi/assets/img/og-card.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23141619'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='16' font-weight='bold' fill='%23ffffff'%3EAY%3C/text%3E%3C/svg%3E" />
   <script>
     (function () {{
@@ -337,7 +337,7 @@ def build_index() -> None:
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-{head_common("Abhishek Yadav — Information Systems Researcher, IIM Ahmedabad", "Abhishek Yadav — Information Systems Researcher at IIM Ahmedabad (Centre for Digital Transformation). Research in AI governance, decision science, applied NLP, and econometrics.", "https://regiusherder.github.io/", "assets/css/styles.css?v=14")}
+{head_common("Abhishek Yadav — Information Systems Researcher, IIM Ahmedabad", "Abhishek Yadav — Information Systems Researcher at IIM Ahmedabad (Centre for Digital Transformation). Research in AI governance, decision science, applied NLP, and econometrics.", "https://abhishekyadav.fyi/", "assets/css/styles.css?v=14")}
   <script type="application/ld+json">
   {{
     "@context": "https://schema.org",
@@ -352,7 +352,7 @@ def build_index() -> None:
       "@type": "CollegeOrUniversity",
       "name": "Amrita Vishwa Vidyapeetham"
     }},
-    "url": "https://regiusherder.github.io/",
+    "url": "https://abhishekyadav.fyi/",
     "sameAs": [
       "https://scholar.google.com/citations?user=JKWwouQAAAAJ&hl=en",
       "https://orcid.org/0009-0009-6293-0805",
