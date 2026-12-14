@@ -337,7 +337,7 @@ def build_index() -> None:
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-{head_common("Abhishek Yadav — Information Systems Researcher, IIM Ahmedabad", "Abhishek Yadav — Information Systems Researcher at IIM Ahmedabad (Centre for Digital Transformation). Research in AI governance, decision science, applied NLP, and econometrics.", "https://abhishekyadav.fyi/", "assets/css/styles.css?v=14")}
+{head_common("Abhishek Yadav — Research Assistant, IIMA | Information Systems","Abhishek Yadav — Information Systems Researcher at IIM Ahmedabad (Centre for Digital Transformation). Research in AI governance, decision science, applied NLP, and econometrics.", "https://abhishekyadav.fyi/", "assets/css/styles.css?v=14")}
   <script type="application/ld+json">
   {{
     "@context": "https://schema.org",
